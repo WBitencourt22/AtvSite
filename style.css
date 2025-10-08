@@ -1,0 +1,162 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.cabecalho {
+    background-color: cadetblue;
+    padding: 20px;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+
+/* 2. Estilo do Nome/Logo */
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+/* 3. Estilo da Navegação (Navbar) */
+.navbar ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    gap: 20px; 
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 2em;
+    padding: 5px 10px;
+}
+
+div.flex-container {
+  display: flex;
+  flex-direction: right;
+}
+
+div.flex-container > div {
+  margin: 20px;
+}
+h2{
+    border-style:ridge
+}
+.container-pesquisa {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0; 
+}
+
+/* 2. Estilo do Contêiner da Barra (Form) */
+.barra-pesquisa {
+    display: flex;
+    width: 100%; /* Agora ele ocupa 100% da caixa de 300px */
+    border: 2px solid cadetblue;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.campo-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px 15px; /* Reduzimos um pouco o padding lateral para caber */
+    font-size: 1em;
+    outline: none;
+}
+
+.botao-pesquisa {
+    background-color: cadetblue;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-pesquisa:hover {
+    background-color: darkcyan;
+}
+
+.caixa-busca{
+    width: 300px;
+    margin-top: 10px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+    float:right;
+    margin-left: 100px;
+}
+.titulo-busca {
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; /* Remove margem superior padrão */
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; /* Linha decorativa */
+    padding-bottom: 5px;
+}
+.caixa-categoria{
+    width: 300px;
+    margin-top: 10px;
+    padding: 80px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+    float:right;
+    margin-left: 100px;
+    clear: right;
+}
+.style-categoria{
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; /* Remove margem superior padrão */
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; /* Linha decorativa */
+    padding-bottom: 5px;
+    margin-top: 0px;
+
+}
+ul{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.caixa-tags{
+    width: 300px;
+    margin-top: 10px;
+    padding: 80px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+    float:right;
+    margin-left: 100px;
+    clear: right;
+
+}
+.style-tags{
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; /* Remove margem superior padrão */
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; /* Linha decorativa */
+    padding-bottom: 5px;
+    margin-top: 0px;
+
+
+}
+
