@@ -1,0 +1,231 @@
+* {
+  
+  padding: 0;
+  margin: 0;
+}
+
+.cabecalho {
+    background-color: cadetblue;
+    padding: 20px;
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+}
+/*layout centralizado do site*/
+.conteudo-principal {
+    max-width: 70%;
+    flex-grow: 1;
+}
+.conteudo-principal h2{
+    color: aqua;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size:1.8em;
+}
+.conteudo-principal p {
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.conteudo-principal img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    margin-top: 10px;
+
+}
+.cotainer nav {
+    width: 300px;
+    flex-shrink: 0;
+}
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    
+}
+
+/* 2. Estilo do Nome/Logo */
+.logo a {
+    color: white;
+    text-decoration: none;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+/* 3. Estilo da Navegação (Navbar) */
+.navbar ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+    display: flex; 
+    gap: 20px; 
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 2em;
+    padding: 5px 10px;
+}
+
+div.flex-container {
+  display:flex;
+  flex-direction: center;
+  margin-right: 20px;
+}
+
+div.flex-container > div {
+  margin: 10px;
+}
+h2{
+    border-style:ridge
+}
+.container-pesquisa {
+    display: flex;
+    justify-content: center;
+    margin: 10px 0; 
+}
+
+/* 2. Estilo do Contêiner da Barra (Form) */
+.barra-pesquisa {
+    display: flex;
+    width: 100%; /* Agora ele ocupa 100% da caixa de 300px */
+    border: 2px solid cadetblue;
+    border-radius: 25px;
+    overflow: hidden;
+
+}
+
+.campo-input {
+    flex-grow: 1;
+    border: none;
+    padding: 10px 15px; /* Reduzimos um pouco o padding lateral para caber */
+    font-size: 1em;
+    outline: none;
+
+}
+
+.botao-pesquisa {
+    background-color: cadetblue;
+    color: #333;
+    border: none;
+    padding: 10px 0px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.botao-pesquisa:hover {
+    background-color: darkcyan;
+}
+
+.caixa-busca{
+    width: 300px;
+    margin-top: 10px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+    margin-left: 10px;
+    text-align: left;
+}
+.titulo-busca {
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; /* Remove margem superior padrão */
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; /* Linha decorativa */
+    padding-bottom: 5px;
+}
+.caixa-categoria{
+    width: 300px;
+    margin-top: 10px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+    text-align: left;
+    margin-left: 10px;
+    
+}
+.caixa-categoria li{
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+}
+.caixa-categoria li:last-child{
+    border-bottom:none;
+}
+.caixa-categoria a{
+    text-decoration: none;
+    color:#555;
+    font-size: 1.1em;
+    display: block;
+    transition: color 0.2s ease, padding-left 0.2 ease;
+}
+.caixa-categoria a:hover{
+    color: cadetblue;
+    padding-left: 5px;
+}
+.style-categoria{
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; /* Remove margem superior padrão */
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; /* Linha decorativa */
+    padding-bottom: 5px;
+    margin-top: 0px;
+
+}
+ul{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+.caixa-tags{
+    width: 300px;
+    margin-top: 10px;
+    padding: 30px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #f9f9f9;
+    box-shadow: 0 2px 5px rgba (0, 0, 0, 0.1);
+   text-align: left;
+    margin-left: 10px;
+}
+.caixa-tags button{
+    background: white;
+    color: balck;
+    border: 1px solid #ccc;
+     padding: 8px 12px;        
+    margin: 5px 5px 5px 0;    
+    cursor: pointer;          
+    border-radius: 20px;      
+    font-size: 0.9em;         
+    transition: background-color 0.3s ease, color 0.3s ease;
+    display: inline-block
+}
+.caixa-tags button:hover{
+    background:cadetblue;
+    color: white;
+    border-color: cadetblue;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.style-tags{
+    font-size: 1.3em;
+    color: #333;
+    margin-top: 0; 
+    margin-bottom: 10px;
+    border-bottom: 2px solid cadetblue; 
+    padding-bottom: 5px;
+    margin-top: 0px;
+}
+
+
