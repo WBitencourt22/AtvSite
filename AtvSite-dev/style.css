@@ -17,7 +17,7 @@
     flex-grow: 1;
 }
 .conteudo-principal h2{
-    color: aqua;
+
     margin-top: 20px;
     margin-bottom: 10px;
     font-size:1.8em;
@@ -31,7 +31,7 @@
     height: auto;
     display: block;
     border-radius: 5px;
-    margin-top: 10px;
+    margin-top: 50px;
 
 }
 .cotainer nav {
@@ -54,6 +54,7 @@
     text-decoration: none;
     font-size: 2.5em;
     font-weight: bold;
+
 }
 
 /* 3. Estilo da Navegação (Navbar) */
@@ -81,9 +82,7 @@ div.flex-container {
 div.flex-container > div {
   margin: 10px;
 }
-h2{
-    border-style:ridge
-}
+
 .container-pesquisa {
     display: flex;
     justify-content: center;
@@ -97,13 +96,14 @@ h2{
     border: 2px solid cadetblue;
     border-radius: 25px;
     overflow: hidden;
+   
 
 }
 
 .campo-input {
-    flex-grow: 1;
+    flex-grow: 3;
     border: none;
-    padding: 10px 15px; /* Reduzimos um pouco o padding lateral para caber */
+    padding: 5px 0px; /* Reduzimos um pouco o padding lateral para caber */
     font-size: 1em;
     outline: none;
 
@@ -111,9 +111,9 @@ h2{
 
 .botao-pesquisa {
     background-color: cadetblue;
-    color: #333;
+    color: white;
     border: none;
-    padding: 10px 0px;
+    padding: 15px 0px;
     font-size: 1em;
     cursor: pointer;
     transition: background-color 0.3s ease;
@@ -227,5 +227,16 @@ ul{
     padding-bottom: 5px;
     margin-top: 0px;
 }
-
+.vermais{
+    text-decoration: none;
+    color:#555;
+    font-size: 1.1em;
+    display: block;
+    transition: color 0.2s ease, padding-left 0.2 ease;
+   
+}
+.footer{
+    text-align: center;
+    gap: 20px;
+}
 
