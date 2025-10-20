@@ -6,11 +6,11 @@
 
 .cabecalho {
     background-color: cadetblue;
-    padding: 20px;
-    display: flex; 
+    padding: 20px 0;
     align-items: center; 
     justify-content: space-between; 
 }
+
 /*layout centralizado do site*/
 .conteudo-principal {
     max-width: 70%;
@@ -103,9 +103,10 @@ div.flex-container > div {
 .campo-input {
     flex-grow: 3;
     border: none;
-    padding: 5px 0px; /* Reduzimos um pouco o padding lateral para caber */
+    padding: 10px; /* Reduzimos um pouco o padding lateral para caber */
     font-size: 1em;
     outline: none;
+   
 
 }
 
@@ -117,6 +118,7 @@ div.flex-container > div {
     font-size: 1em;
     cursor: pointer;
     transition: background-color 0.3s ease;
+    width: 100%;
 }
 
 .botao-pesquisa:hover {
@@ -237,6 +239,9 @@ ul{
 }
 .footer{
     text-align: center;
-    gap: 20px;
+    margin-top: 20px;
+    padding: 20px;
+    margin-bottom: 15px;
+    
 }
 
